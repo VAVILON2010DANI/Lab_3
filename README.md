@@ -10,10 +10,10 @@
 - умение взаимодействовать с компьютером с помощью клавиатуры
 ## Запуск
 1. Скачайте репозиторий.
-2. Откройте "Lab3withTarasov.slnx" в Visual Studio.
+2. Откройте `Lab3withTarasov.slnx` в Visual Studio.
 3. Нажмите F5.
 ## Структура проекта
-- "Program.cs" — основной код программы
+- `Program.cs` — основной код программы
 - `Lab3withTarasov.csproj` — файл проекта
 - `Lab3withTarasov.slnx` — файл решения
 ## Автор
